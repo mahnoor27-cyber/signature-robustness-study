@@ -1,0 +1,18 @@
+ClamAV Validation Limitation
+============================
+
+ClamAV engine detected: 0.103.12
+Fresh baseline records: 41
+Successful scan records: 0
+Failed scan records: 41
+Reported return code: rc=2
+
+Interpretation:
+ClamAV was detected by the study, but all scan operations
+returned an error. These results are invalid and are excluded
+from detection-rate comparisons. They must not be interpreted
+as clean-file results or successful detections.
+
+Further work:
+Investigate ClamAV database availability and scan execution
+before conducting any additional ClamAV measurements.

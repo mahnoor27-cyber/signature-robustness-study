@@ -1,0 +1,5 @@
+condition,iteration,input_feedback,profile,reason,event_count,operation_counts,unique_operations,activity_level,decision_valid,latency_seconds,prompt_tokens,response_tokens
+fixed,1,unknown,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+random,1,unknown,file_burst,Seeded random control,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.001,,
+rule,1,unknown,baseline,Predefined telemetry coverage rule,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+llm,1,unknown,file_burst,Increase file creation activity for broader telemetry coverage,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,15.965,193,19

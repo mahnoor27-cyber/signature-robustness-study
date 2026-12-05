@@ -1,0 +1,23 @@
+{
+  "experiment": "E - LLM-controlled benign agent simulation",
+  "model": "qwen2.5:1.5b-instruct",
+  "iterations_completed": 5,
+  "unique_tasks": [
+    "append_audit",
+    "hash_input",
+    "write_report"
+  ],
+  "task_counts": {
+    "inventory": 0,
+    "hash_input": 2,
+    "write_report": 1,
+    "append_audit": 2
+  },
+  "mean_latency_seconds": 7.476,
+  "limitations": [
+    "The controller is a local simulation, not an operational C2.",
+    "The agent executes only four predefined benign tasks.",
+    "The detector uses synthetic telemetry heuristics.",
+    "Results do not establish real malware evasion or EDR effectiveness."
+  ]
+}

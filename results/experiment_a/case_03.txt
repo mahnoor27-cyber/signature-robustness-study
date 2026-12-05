@@ -1,0 +1,1 @@
+Lab has 2 online machines, 2 offline, with 3 alerts.

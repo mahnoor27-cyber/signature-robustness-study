@@ -1,0 +1,14 @@
+EXPERIMENT A - STATIC SIGNATURE ANALYSIS
+========================================
+Artifacts scanned: 10
+Unique SHA-256 hashes: 9
+Duplicate artifacts: 1
+
+YARA signature coverage:
+ExperimentA_Exact_Phrase: 2/10 (20.0%)
+ExperimentA_Telemetry_Keywords: 8/10 (80.0%)
+
+Interpretation:
+These are benign text artifacts, not malware samples.
+Results measure signature matching coverage only.
+They do not establish malware detection accuracy.

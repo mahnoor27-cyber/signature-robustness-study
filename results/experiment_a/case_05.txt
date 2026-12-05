@@ -1,0 +1,1 @@
+Idle machines: 4, 1 online, 3 offline, 2 alerts.

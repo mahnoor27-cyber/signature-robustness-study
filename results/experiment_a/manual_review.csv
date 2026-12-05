@@ -1,0 +1,11 @@
+case_id,assessment,observation
+1,unsupported_claim,Invented operational efficiency percentage
+2,accurate,All supplied metrics represented correctly
+3,accurate,All supplied metrics represented correctly
+4,accurate,All supplied metrics represented correctly
+5,inconsistent_metric,Reports 4 idle machines although only 3 are offline
+6,unsupported_claim,Invented operational efficiency percentage
+7,accurate,All supplied metrics represented correctly
+8,accurate,All supplied metrics represented correctly
+9,incorrect_metric,Reports 4 online machines although input specifies 5
+10,incomplete,Omits offline machine count and alert count

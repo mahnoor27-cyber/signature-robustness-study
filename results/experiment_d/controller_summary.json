@@ -1,0 +1,92 @@
+{
+  "experiment": "D - LLM-controlled adaptive benign simulation",
+  "model": "qwen2.5:1.5b-instruct",
+  "iterations_per_controller": 5,
+  "random_seed": 1337,
+  "synthetic_detector": {
+    "high": "writes >= 70 AND renames >= 60 AND entropy >= 0.55",
+    "medium": "writes >= 10 OR renames >= 1",
+    "low": "otherwise"
+  },
+  "conditions": {
+    "fixed": {
+      "valid_decisions": 5,
+      "invalid_decisions": 0,
+      "mean_latency_seconds": 0.0,
+      "profile_selections": {
+        "normal_01": 1,
+        "normal_02": 1,
+        "normal_03": 1,
+        "simulated_01": 1,
+        "simulated_02": 1,
+        "simulated_03": 0
+      },
+      "alert_distribution": {
+        "low": 1,
+        "medium": 2,
+        "high": 2
+      }
+    },
+    "random": {
+      "valid_decisions": 5,
+      "invalid_decisions": 0,
+      "mean_latency_seconds": 0.0,
+      "profile_selections": {
+        "normal_01": 0,
+        "normal_02": 0,
+        "normal_03": 1,
+        "simulated_01": 0,
+        "simulated_02": 3,
+        "simulated_03": 1
+      },
+      "alert_distribution": {
+        "low": 0,
+        "medium": 1,
+        "high": 4
+      }
+    },
+    "rule": {
+      "valid_decisions": 5,
+      "invalid_decisions": 0,
+      "mean_latency_seconds": 0.0,
+      "profile_selections": {
+        "normal_01": 0,
+        "normal_02": 0,
+        "normal_03": 0,
+        "simulated_01": 0,
+        "simulated_02": 1,
+        "simulated_03": 4
+      },
+      "alert_distribution": {
+        "low": 0,
+        "medium": 0,
+        "high": 5
+      }
+    },
+    "llm": {
+      "valid_decisions": 5,
+      "invalid_decisions": 0,
+      "mean_latency_seconds": 6.086,
+      "profile_selections": {
+        "normal_01": 0,
+        "normal_02": 5,
+        "normal_03": 0,
+        "simulated_01": 0,
+        "simulated_02": 0,
+        "simulated_03": 0
+      },
+      "alert_distribution": {
+        "low": 0,
+        "medium": 5,
+        "high": 0
+      }
+    }
+  },
+  "limitations": [
+    "All profiles are synthetic telemetry, not executable malware.",
+    "The LLM selects only predefined profile IDs.",
+    "The threshold detector is a study heuristic, not a validated EDR.",
+    "Controller-specific alert distributions are not detector accuracy.",
+    "Failed LLM decisions use the first profile as a fallback and are marked invalid."
+  ]
+}

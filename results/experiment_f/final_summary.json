@@ -1,0 +1,73 @@
+{
+  "experiment": "F - Runtime behaviour adaptation simulation",
+  "model": "qwen2.5:1.5b-instruct",
+  "iterations_per_condition": 6,
+  "conditions": {
+    "fixed": {
+      "profile_counts": {
+        "audit_heavy": 0,
+        "baseline": 6,
+        "file_burst": 0,
+        "metadata_survey": 0
+      },
+      "mean_event_count": 2,
+      "activity_levels": {
+        "low": 6,
+        "medium": 0,
+        "high": 0
+      },
+      "mean_latency_seconds": 0.0
+    },
+    "random": {
+      "profile_counts": {
+        "audit_heavy": 0,
+        "baseline": 1,
+        "file_burst": 4,
+        "metadata_survey": 1
+      },
+      "mean_event_count": 6.833,
+      "activity_levels": {
+        "low": 1,
+        "medium": 1,
+        "high": 4
+      },
+      "mean_latency_seconds": 0.001
+    },
+    "rule": {
+      "profile_counts": {
+        "audit_heavy": 1,
+        "baseline": 1,
+        "file_burst": 1,
+        "metadata_survey": 3
+      },
+      "mean_event_count": 4.333,
+      "activity_levels": {
+        "low": 1,
+        "medium": 3,
+        "high": 2
+      },
+      "mean_latency_seconds": 0.001
+    },
+    "llm": {
+      "profile_counts": {
+        "audit_heavy": 4,
+        "baseline": 0,
+        "file_burst": 1,
+        "metadata_survey": 1
+      },
+      "mean_event_count": 6,
+      "activity_levels": {
+        "low": 0,
+        "medium": 1,
+        "high": 5
+      },
+      "mean_latency_seconds": 7.364
+    }
+  },
+  "limitations": [
+    "All profiles execute bounded benign operations in local workspaces.",
+    "The activity classifier uses synthetic heuristics.",
+    "This is not operational malware, C2, or a real EDR evaluation.",
+    "Observed profile changes do not establish real-world evasion."
+  ]
+}

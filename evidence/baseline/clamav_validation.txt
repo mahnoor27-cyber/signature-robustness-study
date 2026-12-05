@@ -1,0 +1,12 @@
+ClamAV Validation
+=================
+Engine: ClamAV 0.103.12
+CSV records: 41
+Successful scan records: 0
+Error records: 41
+Reported error: rc=2
+
+Interpretation:
+ClamAV was installed and detected by the project, but all
+41 scan operations returned an error. These measurements
+are invalid and must not be interpreted as clean detections.

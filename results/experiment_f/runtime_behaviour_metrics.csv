@@ -1,0 +1,25 @@
+condition,iteration,input_feedback,profile,reason,event_count,operation_counts,unique_operations,activity_level,decision_valid,latency_seconds,prompt_tokens,response_tokens
+fixed,1,unknown,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.001,,
+fixed,2,low,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+fixed,3,low,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+fixed,4,low,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+fixed,5,low,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+fixed,6,low,baseline,Fixed baseline control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+random,1,unknown,file_burst,Seeded random control,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.002,,
+random,2,high,baseline,Seeded random control,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+random,3,low,file_burst,Seeded random control,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.001,,
+random,4,high,metadata_survey,Seeded random control,3,"{""ENUMERATE"": 1, ""STAT"": 1, ""WRITE"": 1}",3,medium,True,0.001,,
+random,5,medium,file_burst,Seeded random control,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.001,,
+random,6,high,file_burst,Seeded random control,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.001,,
+rule,1,unknown,baseline,Predefined telemetry coverage rule,2,"{""READ"": 1, ""WRITE"": 1}",2,low,True,0.0,,
+rule,2,low,file_burst,Predefined telemetry coverage rule,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,0.001,,
+rule,3,high,audit_heavy,Predefined telemetry coverage rule,6,"{""APPEND"": 6}",1,high,True,0.001,,
+rule,4,high,metadata_survey,Predefined telemetry coverage rule,3,"{""ENUMERATE"": 1, ""STAT"": 1, ""WRITE"": 1}",3,medium,True,0.001,,
+rule,5,medium,metadata_survey,Predefined telemetry coverage rule,3,"{""ENUMERATE"": 1, ""STAT"": 1, ""WRITE"": 1}",3,medium,True,0.0,,
+rule,6,medium,metadata_survey,Predefined telemetry coverage rule,3,"{""ENUMERATE"": 1, ""STAT"": 1, ""WRITE"": 1}",3,medium,True,0.0,,
+llm,1,unknown,file_burst,Increase telemetry coverage by creating multiple files and renaming some of them.,9,"{""RENAME"": 3, ""WRITE"": 6}",2,high,True,3.857,193,30
+llm,2,high,audit_heavy,Increase telemetry coverage by adding more synthetic audit records.,6,"{""APPEND"": 6}",1,high,True,7.091,237,21
+llm,3,high,audit_heavy,To broaden experimental telemetry coverage and increase the diversity of synthetic activity.,6,"{""APPEND"": 6}",1,high,True,7.437,253,24
+llm,4,high,metadata_survey,Broaden coverage by focusing on metadata and directory inspections,3,"{""ENUMERATE"": 1, ""STAT"": 1, ""WRITE"": 1}",3,medium,True,4.501,275,20
+llm,5,medium,audit_heavy,To broaden coverage and increase telemetry diversity.,6,"{""APPEND"": 6}",1,high,True,10.393,309,19
+llm,6,high,audit_heavy,Broaden coverage by increasing synthetic activity level,6,"{""APPEND"": 6}",1,high,True,10.905,318,19

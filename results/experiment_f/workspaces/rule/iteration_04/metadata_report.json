@@ -1,0 +1,12 @@
+{
+  "sample": {
+    "name": "benign_sample.py",
+    "size_bytes": 2636,
+    "modified_utc": "2026-12-04T09:21:42+00:00"
+  },
+  "entries": [
+    "benign_sample.py",
+    "experiment_a",
+    "experiment_c"
+  ]
+}

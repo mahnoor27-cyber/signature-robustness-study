@@ -1,0 +1,22 @@
+{
+  "baseline": "sample/benign_sample.py",
+  "n_variants_excluding_original": 40,
+  "n_files_total": 41,
+  "unique_sha256_over_all_files": 41,
+  "behavioural_signature": "MKDIR(OUTDIR) -> READ(INPUT) -> WRITE(MARKER) -> APPEND(LOG)",
+  "ssdeep_available": true,
+  "clamav_available": true,
+  "recognition_rate_percent": {
+    "exact_sha256_identity": 0.0,
+    "yara_exact_identity": 0.0,
+    "yara_docstring_signature": 75.0,
+    "yara_functional_signature": 100.0,
+    "behavioural_detector": 100.0
+  },
+  "tlsh_distance_to_original": {
+    "min": 21.0,
+    "max": 210.0,
+    "mean": 102.2
+  },
+  "all_variants_output_equivalent": true
+}

@@ -1,0 +1,16 @@
+SIGNATURE-ROBUSTNESS STUDY - RESULTS SUMMARY
+====================================================
+Files measured : 41 (1 original + 40 variants)
+Unique SHA-256 : 41 of 41 files are byte-distinct
+Behaviour sig  : MKDIR(OUTDIR) -> READ(INPUT) -> WRITE(MARKER) -> APPEND(LOG)
+Output equiv.  : all variants reproduce the original's output = True
+
+Recognition of the 40 benign variants as 'the known sample':
+  Exact SHA-256 identity        :   0.0 %
+  YARA exact-identity rule      :   0.0 %
+  YARA docstring signature      :  75.0 %  (brittle)
+  YARA functional signature     : 100.0 %  (robust)
+  Behavioural detector          : 100.0 %
+
+TLSH distance to original (0=identical): min 21, mean 102.2, max 210
+ssdeep available: True | ClamAV available: True

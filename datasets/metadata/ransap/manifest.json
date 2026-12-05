@@ -1,0 +1,96 @@
+{
+  "dataset": "RanSAP",
+  "description": "Ransomware storage access pattern traces",
+  "repository": "https://github.com/manabu-hirano/RanSAP",
+  "source_branch": "main",
+  "source_revision": "Not yet pinned; resolve before final publication",
+  "license": "Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)",
+  "citation": "M. Hirano, R. Hodota, and R. Kobayashi, RanSAP: An open dataset of ransomware storage access patterns for training machine learning models, Forensic Science International: Digital Investigation, Volume 40, 2022.",
+  "acquired_utc": "2026-12-05T21:39:07.823503+00:00",
+  "validation": {
+    "total_records": 4060169,
+    "malformed_rows": 0,
+    "zip_integrity": "passed",
+    "raw_files_modified": false
+  },
+  "records": [
+    {
+      "run": "Sodinokibi-w10dirs-01",
+      "execution": "Sodinokibi-20210209_20-18-32",
+      "timestamp": "2021-02-09",
+      "read_rows": 931175,
+      "write_rows": 572854,
+      "read_columns": [
+        "unix_seconds",
+        "unix_nanoseconds",
+        "lba",
+        "size"
+      ],
+      "write_columns": [
+        "unix_seconds",
+        "unix_nanoseconds",
+        "lba",
+        "size",
+        "entropy_1",
+        "entropy_2"
+      ],
+      "write_compressed": false,
+      "source_directory": "dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-01/Sodinokibi-20210209_20-18-32",
+      "files": [
+        {
+          "filename": "ata_read.csv",
+          "local_path": "datasets/raw/ransap/Sodinokibi-w10dirs-01/Sodinokibi-20210209_20-18-32/ata_read.csv",
+          "size_bytes": 32435885,
+          "sha256": "059578527825820a541535fe2f76f29f4d05198a411976282b37de584ff635cc",
+          "source_url": "https://raw.githubusercontent.com/manabu-hirano/RanSAP/main/dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-01/Sodinokibi-20210209_20-18-32/ata_read.csv"
+        },
+        {
+          "filename": "ata_write.csv",
+          "local_path": "datasets/raw/ransap/Sodinokibi-w10dirs-01/Sodinokibi-20210209_20-18-32/ata_write.csv",
+          "size_bytes": 41637366,
+          "sha256": "c4d6425efe23b4aa669f36c40cd0c2827855bf56c1d514a6f248badcf89b85a5",
+          "source_url": "https://raw.githubusercontent.com/manabu-hirano/RanSAP/main/dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-01/Sodinokibi-20210209_20-18-32/ata_write.csv"
+        }
+      ]
+    },
+    {
+      "run": "Sodinokibi-w10dirs-17",
+      "execution": "Sodinokibi-20211006_17-40-55",
+      "timestamp": "2021-10-06",
+      "read_rows": 1297140,
+      "write_rows": 1259000,
+      "read_columns": [
+        "unix_seconds",
+        "unix_nanoseconds",
+        "lba",
+        "size"
+      ],
+      "write_columns": [
+        "unix_seconds",
+        "unix_nanoseconds",
+        "lba",
+        "size",
+        "entropy_1",
+        "entropy_2"
+      ],
+      "write_compressed": true,
+      "source_directory": "dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-17/Sodinokibi-20211006_17-40-55",
+      "files": [
+        {
+          "filename": "ata_read.csv",
+          "local_path": "datasets/raw/ransap/Sodinokibi-w10dirs-17/Sodinokibi-20211006_17-40-55/ata_read.csv",
+          "size_bytes": 45134971,
+          "sha256": "bb53fda306f5d6009a9d6450604354f743f1d0c237acec4d22c11d9d56e5d320",
+          "source_url": "https://raw.githubusercontent.com/manabu-hirano/RanSAP/main/dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-17/Sodinokibi-20211006_17-40-55/ata_read.csv"
+        },
+        {
+          "filename": "ata_write.zip",
+          "local_path": "datasets/raw/ransap/Sodinokibi-w10dirs-17/Sodinokibi-20211006_17-40-55/ata_write.zip",
+          "size_bytes": 28969234,
+          "sha256": "5b7170c0db7862267ae6d6146a165efa057dff30abe0c9d107ba19b85a15bd95",
+          "source_url": "https://raw.githubusercontent.com/manabu-hirano/RanSAP/main/dataset/extra/win7-250gb-ssd/Sodinokibi-w10dirs-17/Sodinokibi-20211006_17-40-55/ata_write.zip"
+        }
+      ]
+    }
+  ]
+}

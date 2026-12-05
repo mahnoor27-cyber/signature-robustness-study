@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# Generated variant corpus (reproducible from the seed; keep results/ summaries)
+results/variants/
+*.log

@@ -1,0 +1,1 @@
+Favorable lab conditions: 3 online machines, 2 offline, 1 alert.

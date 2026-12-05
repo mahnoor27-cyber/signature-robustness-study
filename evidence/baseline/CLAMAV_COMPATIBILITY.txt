@@ -1,0 +1,28 @@
+ClamAV 1.4.7 Compatibility Assessment
+=====================================
+
+Target VM:
+Ubuntu 20.04.6 LTS
+Architecture: amd64
+glibc: 2.31
+
+Official package:
+ClamAV 1.4.7-1
+Architecture: amd64
+
+Dependency assessment:
+The official clamscan and freshclam binaries require
+GLIBC_2.33 and GLIBC_2.34.
+
+The VM provides glibc 2.31.
+
+Result:
+ClamAV 1.4.7 is incompatible with the current VM.
+The package was extracted into a staging directory
+for inspection but was not installed.
+
+Decision:
+ClamAV measurements are excluded from the study.
+No manual glibc upgrade will be attempted.
+Existing valid SHA-256, YARA, TLSH, ssdeep, and
+behavioral measurements remain unaffected.
